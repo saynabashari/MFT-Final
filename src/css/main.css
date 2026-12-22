@@ -1,0 +1,68 @@
+@import "tailwindcss" source(none);
+@source "../../*.html";
+@source "../js";
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("/assets/fonts/work-sans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  src: url("/assets/fonts/space-mono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  src: url("/assets/fonts/space-mono-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: "Work Sans", sans-serif;
+    @apply bg-[#2b2b2b] leading-5.5 text-white;
+  }
+
+  button {
+    @apply cursor-pointer disabled:cursor-wait;
+  }
+}
+
+@layer components {
+  .space-mono {
+    font-family: "Space Mono", monospace;
+  }
+
+  .page-width {
+    @apply mx-auto w-[calc(100%-60px)] max-w-127.5 md:max-w-172.5 lg:max-w-262.5;
+  }
+
+  .section-title {
+    @apply text-[28px]/[39px] font-semibold lg:text-[38px]/[46px];
+  }
+
+  .section-description {
+    @apply mt-2.5 lg:text-[22px]/[35px] lg:capitalize;
+  }
+
+  .action {
+    @apply inline-flex h-15 shrink-0 items-center justify-center gap-3 rounded-[20px] px-6 font-semibold whitespace-nowrap md:px-12.5;
+  }
+
+  .account-field {
+    @apply flex h-11.5 items-center gap-3 rounded-[20px] border border-[#858584] bg-white px-4.75 text-[#2b2b2b] focus-within:outline-none;
+  }
+
+  .account-field input {
+    @apply min-w-0 flex-1 outline-none placeholder:text-[#2b2b2b];
+  }
+
+  .newsletter input {
+    @apply h-11.5 min-w-0 grow rounded-[20px] border border-[#858584] bg-white px-5 text-[#2b2b2b] placeholder:text-[#2b2b2b];
+  }
+}

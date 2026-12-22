@@ -1,0 +1,220 @@
+{
+  "collections": [
+    {
+      "id": 1,
+      "name": "DSGN Animals",
+      "total_items": 1025,
+      "images": [
+        "/assets/images/collections/dsgn-animals-1.png",
+        "/assets/images/collections/dsgn-animals-2.png",
+        "/assets/images/collections/dsgn-animals-3.png"
+      ],
+      "creator_id": 6
+    },
+    {
+      "id": 2,
+      "name": "Magic Mushrooms",
+      "total_items": 1422,
+      "images": [
+        "/assets/images/collections/magic-mushrooms-1.png",
+        "/assets/images/collections/magic-mushrooms-2.png",
+        "/assets/images/collections/magic-mushrooms-3.png"
+      ],
+      "creator_id": 7
+    },
+    {
+      "id": 3,
+      "name": "Disco Machines",
+      "total_items": 1605,
+      "images": [
+        "/assets/images/collections/disco-machines-1.png",
+        "/assets/images/collections/disco-machines-2.png",
+        "/assets/images/collections/disco-machines-3.png"
+      ],
+      "creator_id": 8
+    }
+  ],
+
+  "creators": [
+    {
+      "id": 1,
+      "name": "Keepitreal",
+      "image": "/assets/images/creators/keepitreal.png",
+      "total_sales": 34.53,
+      "currency": "ETH"
+    },
+    {
+      "id": 2,
+      "name": "DigiLab",
+      "image": "/assets/images/creators/digilab.png",
+      "total_sales": 42.17,
+      "currency": "ETH"
+    },
+    {
+      "id": 3,
+      "name": "GravityOne",
+      "image": "/assets/images/creators/gravityone.png",
+      "total_sales": 28.94,
+      "currency": "ETH"
+    },
+    {
+      "id": 4,
+      "name": "Juanie",
+      "image": "/assets/images/creators/juanie.png",
+      "total_sales": 51.63,
+      "currency": "ETH"
+    },
+    {
+      "id": 5,
+      "name": "BlueWhale",
+      "image": "/assets/images/creators/bluewhale.png",
+      "total_sales": 19.85,
+      "currency": "ETH"
+    },
+    {
+      "id": 6,
+      "name": "Mr Fox",
+      "image": "/assets/images/creators/mrfox.png",
+      "total_sales": 47.32,
+      "currency": "ETH"
+    },
+    {
+      "id": 7,
+      "name": "Shroomie",
+      "image": "/assets/images/creators/shroomie.png",
+      "total_sales": 63.71,
+      "currency": "ETH"
+    },
+    {
+      "id": 8,
+      "name": "Robotica",
+      "image": "/assets/images/creators/robotica.png",
+      "total_sales": 15.49,
+      "currency": "ETH"
+    },
+    {
+      "id": 9,
+      "name": "RustyRobot",
+      "image": "/assets/images/creators/rustyrobot.png",
+      "total_sales": 38.56,
+      "currency": "ETH"
+    },
+    {
+      "id": 10,
+      "name": "Animakid",
+      "image": "/assets/images/creators/animakid.png",
+      "total_sales": 72.14,
+      "currency": "ETH"
+    },
+    {
+      "id": 11,
+      "name": "Dotgu",
+      "image": "/assets/images/creators/dotgu.png",
+      "total_sales": 24.68,
+      "currency": "ETH"
+    },
+    {
+      "id": 12,
+      "name": "Ghiblier",
+      "image": "/assets/images/creators/ghiblier.png",
+      "total_sales": 56.92,
+      "currency": "ETH"
+    }
+  ],
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "Art",
+      "image": "/assets/images/categories/art.png",
+      "icon": "/assets/icons/categories/art.svg"
+    },
+    {
+      "id": 2,
+      "name": "Collectibles",
+      "image": "/assets/images/categories/collectibles.png",
+      "icon": "/assets/icons/categories/collectibles.svg"
+    },
+    {
+      "id": 3,
+      "name": "Music",
+      "image": "/assets/images/categories/music.png",
+      "icon": "/assets/icons/categories/music.svg"
+    },
+    {
+      "id": 4,
+      "name": "Photography",
+      "image": "/assets/images/categories/photography.png",
+      "icon": "/assets/icons/categories/photography.svg"
+    },
+    {
+      "id": 5,
+      "name": "Video",
+      "image": "/assets/images/categories/video.png",
+      "icon": "/assets/icons/categories/video.svg"
+    },
+    {
+      "id": 6,
+      "name": "Utility",
+      "image": "/assets/images/categories/utility.png",
+      "icon": "/assets/icons/categories/utility.svg"
+    },
+    {
+      "id": 7,
+      "name": "Sport",
+      "image": "/assets/images/categories/sport.png",
+      "icon": "/assets/icons/categories/sport.svg"
+    },
+    {
+      "id": 8,
+      "name": "Virtual Worlds",
+      "image": "/assets/images/categories/virtual-worlds.png",
+      "icon": "/assets/icons/categories/virtual-worlds.svg"
+    }
+  ],
+
+  "nfts": [
+    {
+      "id": 1,
+      "name": "Distant Galaxy",
+      "image": "/assets/images/nfts/distant-galaxy.png",
+      "creator_id": 3,
+      "price": {
+        "amount": 1.63,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 0.33,
+        "currency": "wETH"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Life On Edena",
+      "image": "/assets/images/nfts/life-on-edena.png",
+      "creator_id": 5,
+      "price": {
+        "amount": 2.45,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 0.45,
+        "currency": "wETH"
+      }
+    },
+    {
+      "id": 3,
+      "name": "AstroFiction",
+      "image": "/assets/images/nfts/astro-fiction.png",
+      "creator_id": 11,
+      "price": {
+        "amount": 3.1,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 1.25,
+        "currency": "wETH"
+      }
+    }
+  ]
+}

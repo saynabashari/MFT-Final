@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "id": "5b5f6512-51d3-46e6-b57f-a3977bcf47d2",
+      "username": "sayna",
+      "email": "saynabashari@gmail.com",
+      "password": "scrypt:21232b6b97303ab946c1940e1a5122da:947b58f2929517e2f05d4c1ea197a46ce4bf9ace1f42c6c5d04a502b141bea0efb5b8f0d63a70ad0b5f5e2ce176a5fe710f359d4129b146600797a1c674f5711"
+    }
+  ]
+}
