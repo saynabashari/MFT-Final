@@ -66,3 +66,8 @@
     @apply h-11.5 min-w-0 grow rounded-[20px] border border-[#858584] bg-white px-5 text-[#2b2b2b] placeholder:text-[#2b2b2b];
   }
 }
+
+::selection {
+  background-color: #a259ff;
+  color: #ffffff;
+}
